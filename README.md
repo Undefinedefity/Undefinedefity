@@ -1,4 +1,4 @@
-# Daifeng Li · 李岱峰
+# Daifeng Li
 
 I’m a robotics R&D engineer at Galaxea, working on robot motion control, teleoperation, and system integration. My research at SUSTech’s CLEAR Lab focused on legged robotics and robot learning.
 
